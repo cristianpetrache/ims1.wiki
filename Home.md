@@ -29,3 +29,9 @@ The same validation rules apply.
 
 ## Non-functional Requirements
 The system must be highly available and be able to take additional load without code changes. In case of disruptions, it is acceptable if users need to login again before continuing to interact with the services.
+
+## Petrache SRL has provided a Postman collection here:
+https://www.getpostman.com/collections/94bd4e472303f208f894
+
+- POST on https://validate.mybluemix.net/token/your_github_user_here creates a token (you must replace your_github_user_here with your github user) - the response contains a json in the format {"token": "someSpecialToken"}
+- PUT on https://validate.mybluemix.net/token consumes the token (a 200 http return code means the token was ok) - the body must be a json in this format: {"token": "someSpecialToken"}
